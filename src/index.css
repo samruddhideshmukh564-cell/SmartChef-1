@@ -852,16 +852,17 @@ input, select, textarea {
 
 .food-footer {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px;
   padding-top: 12px;
   border-top: 1px solid var(--border);
 }
 
 .food-price {
   font-family: 'Poppins', sans-serif;
-  font-size: 1.18rem;
+  font-size: 1.15rem;
   font-weight: 700;
   color: var(--text);
 }
@@ -874,10 +875,11 @@ input, select, textarea {
 
 .details-btn {
   padding: 8px 12px;
-  border-radius: var(--radius-full);
+  border-radius: 6px;
   border: 1px solid var(--border);
   font-size: 0.8rem;
   font-weight: 600;
+  white-space: nowrap;
   color: var(--text-muted);
   transition: var(--transition);
 }
