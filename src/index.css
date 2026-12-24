@@ -568,7 +568,7 @@ input, select, textarea {
 
 .hero-collage-main:hover img,
 .hero-collage-sub:hover img {
-  transform: scale(1.06);
+  transform: scale(1.1);
 }
 
 .hero-img-tag {
@@ -582,33 +582,6 @@ input, select, textarea {
   border-radius: var(--radius-full);
   font-size: 0.78rem;
   font-weight: 600;
-}
-
-.floating-pill {
-  position: absolute;
-  background: var(--card-bg);
-  border: 1px solid var(--border);
-  box-shadow: var(--shadow-md);
-  border-radius: var(--radius-md);
-  padding: 10px 14px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 0.84rem;
-  font-weight: 600;
-  z-index: 2;
-  animation: floatSlow 4s ease-in-out infinite;
-}
-
-.floating-pill-1 {
-  top: 0;
-  right: 0;
-}
-
-.floating-pill-2 {
-  bottom: 0;
-  left: -8px;
-  animation-delay: 1.5s;
 }
 
 /* Categories Section */
@@ -631,7 +604,6 @@ input, select, textarea {
 }
 
 .category-card:hover {
-  transform: translateY(-5px);
   box-shadow: var(--shadow-md);
 }
 
@@ -777,7 +749,6 @@ input, select, textarea {
 }
 
 .food-card:hover {
-  transform: translateY(-6px);
   box-shadow: var(--shadow-md);
 }
 
@@ -796,7 +767,7 @@ input, select, textarea {
 }
 
 .food-card:hover .food-img-wrap img {
-  transform: scale(1.07);
+  transform: scale(1.1);
 }
 
 .food-top-badges {
@@ -956,7 +927,6 @@ input, select, textarea {
 }
 
 .choco-card:hover {
-  transform: translateY(-6px);
   background: rgba(255, 249, 242, 0.12);
   box-shadow: 0 18px 36px rgba(0, 0, 0, 0.35);
 }
@@ -1024,8 +994,15 @@ input, select, textarea {
 }
 
 .offer-card:hover {
-  transform: translateY(-5px);
   box-shadow: var(--shadow-md);
+}
+
+.offer-img-wrap img {
+  transition: transform 0.45s ease;
+}
+
+.offer-card:hover .offer-img-wrap img {
+  transform: scale(1.06);
 }
 
 .offer-img-wrap {
@@ -1894,7 +1871,6 @@ input, select, textarea {
 }
 
 .discover-card:hover {
-  transform: translateY(-5px);
   box-shadow: var(--shadow-md);
 }
 
@@ -1913,7 +1889,7 @@ input, select, textarea {
 }
 
 .discover-card:hover .discover-img-wrap img {
-  transform: scale(1.06);
+  transform: scale(1.1);
 }
 
 .discover-body {

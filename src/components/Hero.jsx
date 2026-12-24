@@ -1,4 +1,5 @@
 import { Flame, ShieldCheck, Truck, ArrowRight, Sparkles } from 'lucide-react';
+import freshHerbPastaImg from '../assets/fresh-herb-pasta.jpg';
 
 export default function Hero({ onExploreMenu, onOrderNow }) {
   return (
@@ -59,10 +60,6 @@ export default function Hero({ onExploreMenu, onOrderNow }) {
         </div>
 
         <div className="hero-visual">
-          <div className="floating-pill floating-pill-1">
-            <span>🍕 Stone-Baked Pizzas</span>
-          </div>
-
           <div className="hero-collage-main">
             <img
               src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80"
@@ -89,14 +86,10 @@ export default function Hero({ onExploreMenu, onOrderNow }) {
 
           <div className="hero-collage-sub" style={{ gridColumn: '1 / -1', height: '140px' }}>
             <img
-              src="https://images.unsplash.com/photo-1621996346565-e3d3d4a7582a?auto=format&fit=crop&w=900&q=80"
+              src={freshHerbPastaImg}
               alt="Creamy Italian Pasta"
             />
             <span className="hero-img-tag">Fresh Herb Pasta</span>
-          </div>
-
-          <div className="floating-pill floating-pill-2">
-            <span>⭐ 4.9 Rated Kitchen</span>
           </div>
         </div>
       </div>

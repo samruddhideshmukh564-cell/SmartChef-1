@@ -1,3 +1,5 @@
+import freshHerbPastaImg from '../assets/fresh-herb-pasta.jpg';
+
 export const CATEGORIES = [
   {
     id: 'Pizza',
@@ -295,7 +297,7 @@ export const FOODS = [
     isVeg: true,
     description: 'Al dente pasta simmered in spicy tomato arrabbiata with black olives, basil, and parmesan.',
     ingredients: ['Spaghetti / Penne', 'Tomato Arrabbiata', 'Black Olives', 'Chili Flakes', 'Basil'],
-    image: 'https://images.unsplash.com/photo-1621996346565-e3d3d4a7582a?auto=format&fit=crop&w=800&q=80',
+    image: freshHerbPastaImg,
   },
 
   // INDIAN FOOD
